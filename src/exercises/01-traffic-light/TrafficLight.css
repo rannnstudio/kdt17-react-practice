@@ -88,3 +88,35 @@ body {
 .actions button:active {
   transform: scale(0.96);
 }
+
+.traffic-app.red-bg {
+  background-color: #fff1f2;
+}
+
+.traffic-app.yellow-bg {
+  background-color: #fefce8;
+}
+
+.traffic-app.green-bg {
+  background-color: #f0fdf4;
+}
+
+.traffic-app {
+  transition: background-color 0.3s;
+}
+
+.message.red-text {
+  color: #ef4444;
+}
+
+.message.yellow-text {
+  color: #ca8a04;
+}
+
+.message.green-text {
+  color: #16a34a;
+}
+
+.message {
+  transition: color 0.3s;
+}
